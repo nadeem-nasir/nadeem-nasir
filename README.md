@@ -2,9 +2,7 @@
 
 <h1 align="center">Hi, Hej 👋 I'm Nadeem Nasir </h1>
 <p align="center"> Thank you for visiting my GitHub profile 😊 </p>
-<p align="center">I am a Microsoft certified solutions architect with 16 years of experience in designing and optimizing cloud architectures that enhance reliability, performance, security, cost-efficiency, and scalability </p >
-<h5 align="center"> I am Genuine, Humble, Brave, Sincere </h5>
-<h5 align="center">I enjoy inspiring tech and what I do to help others in their tech journey! 💖</h5>
+<p align="center"> I’m a forward‑thinking architect who builds AI‑driven cloud and data solutions. With 16 years of experience, I’ve designed scalable, secure, and reliable systems for large enterprises. My background in software development and my certifications as a Microsoft Azure Solutions Architect shape the way I solve problems—always with clarity, automation, and business impact in mind.</p >
 
 <h3 align="left">Let's connect!:</h3>
 <p align="left">
